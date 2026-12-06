@@ -2,7 +2,7 @@
 """
 sync_from_app.py — Pull Telegram exports from the tankz-tg-knowledge app into raw/.
 
-The app (/Users/Artyom_Vetlugin/AVPetProjects/tankz-tg-knowledge) incrementally
+The app (/Users/Artyom_Vetlugin/Claude/Projects/My pet projects/tankz-tg-knowledge) incrementally
 exports forum topics to data/<topic>/YYYY-MM.md (+ media/). Its format is byte-for-byte
 the same layout raw/tankz-club/ expects, so syncing is a smart mirror + filter, no
 conversion.
@@ -48,7 +48,7 @@ RAW_TANKZ = WIKI_ROOT / "raw" / "tankz-club"
 FILTER_SCRIPT = TOOLS_DIR / "filter_t500.py"
 STATE_FILE = TOOLS_DIR / ".sync-state.json"
 MANIFEST_FILE = TOOLS_DIR / ".changed-months"
-DEFAULT_APP_DIR = Path("/Users/Artyom_Vetlugin/AVPetProjects/tankz-tg-knowledge")
+DEFAULT_APP_DIR = Path("/Users/Artyom_Vetlugin/Claude/Projects/My pet projects/tankz-tg-knowledge")
 
 # ── Topic policy ─────────────────────────────────────────────────────────────
 # class:

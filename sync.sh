@@ -15,7 +15,7 @@ if [ -d "$HOME/.nvm/versions/node" ]; then
 fi
 
 VAULT="/Users/Artyom_Vetlugin/Library/Mobile Documents/iCloud~md~obsidian/Documents/avwiki/tank500-wiki"
-REPO="/Users/Artyom_Vetlugin/AVPetProjects/tank500-kzwiki-publish"
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MSG="${1:-update wiki}"
 
 cd "$REPO"
