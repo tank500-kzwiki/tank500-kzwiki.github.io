@@ -1,2 +1,0 @@
-# Изменённые цели ingest со времени последнего разбора.
-# Формат: <dir>/<YYYY-MM>.md  NEW|GREW  — заполняет sync_from_app.py, чистит wiki-ingest.

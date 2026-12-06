@@ -33,8 +33,7 @@ mkdir -p "$REPO/llm-kit/skills"
 cp "$VAULT/CLAUDE.md" "$REPO/llm-kit/CLAUDE.md"
 rsync -a --delete "$VAULT/.claude/skills/" "$REPO/llm-kit/skills/"
 
-echo "==> Инструменты: tools/ -> tools/"
-rsync -a --delete "$VAULT/tools/" "$REPO/tools/"
+# tools/ не публикуется: внутри локальные пути и служебное состояние sync.
 
 echo "==> git commit + push"
 git add -A
